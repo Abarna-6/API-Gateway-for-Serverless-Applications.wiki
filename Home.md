@@ -1,4 +1,4 @@
-**### **Major Ideology behind using of Amazon API Gateway for Serverless Application****
+**#  Major Ideology behind using of Amazon API Gateway for Serverless Application**
 
 > Design
 > * Designing APIs
