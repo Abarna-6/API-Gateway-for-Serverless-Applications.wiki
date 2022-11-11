@@ -1,5 +1,5 @@
 #   Major Ideology behind using of Amazon API Gateway for Serverless Application
-For serverless Applications, I prefer usage of Amazon Gateway Applications because of the following reasons,
+For serverless Applications, I prefer using Amazon Gateway Applications because of the following reasons,
 > Design
 > * Designing APIs
 > * Managing Access to your APIs
