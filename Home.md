@@ -84,11 +84,11 @@ The last part of the URL may include a resource and a resource path.
 # **Steps to Build an API with API Gateway**
 The basic steps for creating an API from the API Gateway console can be mapped directly to the API breakdown of the invoke URL:
 **Create the API**
-https://s3.amazonaws.com/CAPS-SSE/soju/3696/e241286d-f1ef-4421-a11f-10df7b0e82f6/SOJU_IMAGE?versionId=Qxm43EyKx6qeUqSLIpchGjlWD1jbS_S6&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20221111T025939Z&X-Amz-SignedHeaders=host&X-Amz-Expires=7200&X-Amz-Credential=AKIAWBV6LQ4QGAVVTZ74%2F20221111%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=8e14f4d1a46d30b60185340277cf1330a86fe197a13eae6ec92f86fcf1742340
+![](https://s3.amazonaws.com/CAPS-SSE/soju/3696/e241286d-f1ef-4421-a11f-10df7b0e82f6/SOJU_IMAGE?versionId=Qxm43EyKx6qeUqSLIpchGjlWD1jbS_S6&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20221111T025939Z&X-Amz-SignedHeaders=host&X-Amz-Expires=7200&X-Amz-Credential=AKIAWBV6LQ4QGAVVTZ74%2F20221111%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=8e14f4d1a46d30b60185340277cf1330a86fe197a13eae6ec92f86fcf1742340)
 **Create and name API**
 Choose the Create API option from the console. The other key selection you must make to save your API is the Endpoint type. 
 When you save your API, AWS generates a unique ID for that API name, which becomes part of the hostname in the invoke URL.
-https://s3.amazonaws.com/CAPS-SSE/soju/1a26/219f4d61-c8e6-43d8-8072-1a3c9d0fd789/SOJU_IMAGE?versionId=G3nPs_urAR2J5pEd9OOHT4GGp29XKEc6&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20221111T025939Z&X-Amz-SignedHeaders=host&X-Amz-Expires=7200&X-Amz-Credential=AKIAWBV6LQ4QGAVVTZ74%2F20221111%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=79babb5720ed9d729ad810bdcb958d8e236a565e43b34f1a1dccd45b30db6951
+![] (https://s3.amazonaws.com/CAPS-SSE/soju/1a26/219f4d61-c8e6-43d8-8072-1a3c9d0fd789/SOJU_IMAGE?versionId=G3nPs_urAR2J5pEd9OOHT4GGp29XKEc6&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20221111T025939Z&X-Amz-SignedHeaders=host&X-Amz-Expires=7200&X-Amz-Credential=AKIAWBV6LQ4QGAVVTZ74%2F20221111%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=79babb5720ed9d729ad810bdcb958d8e236a565e43b34f1a1dccd45b30db6951)
 **Add Resources**
 Use the Actions/Create Resource option to create a resource. 
 You can create parent-child relationships among your resources for an API, and you can specify path parameters using curly brackets.
